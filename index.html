@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071019"><title>TRON 3D</title>
+<link rel="stylesheet" href="interfaz.css"></head>
+<body><canvas id="arena" aria-label="Arena tridimensional en primera persona"></canvas>
+<header><div class="marca"><svg viewBox="0 0 44 40" aria-hidden="true"><path d="M3 32 17 7h9L12 32zm16 0L33 7h8L27 32z" fill="currentColor"/></svg><span>TRON <b>3D</b></span></div>
+<div class="utilidades"><span id="fase">EN ESPERA</span><button id="sonido" aria-label="Silenciar sonido" title="Silenciar sonido (M)">♫</button><button id="pausa" aria-label="Pausar" title="Pausar o continuar (P / Esc)" disabled>Ⅱ</button></div></header>
+<main id="panel"><div class="categoria"><i></i> ARENA DE SUPERVIVENCIA</div><h1 id="titulo">TRON<br><em>3D</em></h1>
+<p id="mensaje">Cinco rivales. Una arena. Sobrevive a las estelas de luz.</p>
+<button class="accion" id="accion"><span id="etiqueta">INICIAR CARRERA</span><strong>→</strong></button></main>
+<aside id="datos" hidden><span>VELOCIDAD</span><b id="velocidad">47</b> km/h <hr><span>RIVALES</span> <strong id="rivales">5 / 5</strong><strong id="efectos" style="color:#97ffe1"></strong></aside>
+<footer><div><kbd>W / ↑</kbd><small>Acelerar</small></div><div><kbd>S / ↓</kbd><small>Frenar</small></div><div><kbd>A D / ← →</kbd><small>Girar </small></div><div><kbd>P / Esc</kbd><small>Pausa</small></div><div><kbd>M</kbd><small>Sonido</small></div></footer>
+<script src="tres.js"></script><script src="simulacion.js"></script><script src="escena.js"></script><script src="juego.js"></script></body></html>
